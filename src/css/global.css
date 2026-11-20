@@ -401,12 +401,12 @@ img {
   height: 100%;
   object-fit: cover;
 }
-@media (min-width: 64em) {
+/* @media (min-width: 64em) {
   .hero-img picture {
     max-width: 90%;
     margin-inline: auto;
   }
-}
+} */
 
 @media (max-width: 40em) {
   .hero-video {

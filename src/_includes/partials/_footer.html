@@ -71,7 +71,9 @@
         >
           Rendez-vous
         </a>
-        <a href="/newsletter/" class="contact-btn">Newsletter</a>
+        <a href="{{ base }}/newsletter/" class="contact-btn"
+          >Newsletter</a
+        >
       </div>
     </div>
     {% for h in contact.horaires %} {% if h.icone == 'shop' %}

@@ -1,14 +1,5 @@
 /* ---------- Achat-vente ---------- */
 
-/* visuels Illustrator */
-.av-media {
-  max-width: 28rem;
-  width: 100%;
-  justify-self: center;
-}
-.av-media picture {
-  display: block;
-}
 .av-img {
   height: auto;
   object-fit: contain;
