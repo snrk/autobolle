@@ -3,15 +3,15 @@ const env = process.env.ELEVENTY_ENV || 'development'
 const urls = {
   production: {
     url: 'https://autobolle.ch',
-    apiUrl: 'https://autobolle.ch/getCars.php',
+    apiUrl: '/getCars.php',
   },
   liveAb: {
     url: 'https://autobolle.ch/ab',
-    apiUrl: 'https://autobolle.ch/ab/getCars.php',
+    apiUrl: '/ab/getCars.php',
   },
   liveTest: {
     url: 'https://gabrielbuser.ch/ab',
-    apiUrl: 'https://gabrielbuser.ch/ab/getCars.php',
+    apiUrl: '/ab/getCars.php',
   },
   development: {
     url: 'http://localhost:8080',

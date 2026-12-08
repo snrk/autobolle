@@ -11,8 +11,8 @@ $listingsRes = file_get_contents("https://api.autoscout24.ch/public/v1/sellers/{
 
 $data = json_decode($listingsRes, true);
 $data['content'] = array_values(array_filter(
-    $data['content'],
-    fn($car) => $car['status'] === 'activated'
+    $data['content'] ?? [],
+    function ($car) { return $car['status'] === 'activated'; }
 ));
 
 echo json_encode($data);

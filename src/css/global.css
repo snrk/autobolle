@@ -326,9 +326,6 @@ section.home {
     justify-content: center;
     align-items: flex-start;
   }
-  .br-mobile {
-    display: none;
-  }
 }
 @media (max-width: 40em) {
   .hero-content {

@@ -1,0 +1,18 @@
+---
+permalink: /public/.htaccess  
+eleventyExcludeFromCollections: true
+---
+{% if env == "production" %}ErrorDocument 404 /404.html
+
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^ https://autobolle.ch%{REQUEST_URI} [R=301,L]
+
+# Anciennes URL (CMS Made Simple)
+RewriteRule ^index\.php$ / [R=301,L,QSD]
+RewriteRule ^vehicules\.html$ /vehicules-occasion/ [R=301,L]
+RewriteRule ^atelier\.html$ /atelier/ [R=301,L]
+RewriteRule ^station-service\.html$ /shop/ [R=301,L]
+RewriteRule ^a-propos\.html$ /notre-histoire/ [R=301,L]
+{% else %}ErrorDocument 404 {{ base }}/404.html
+{% endif %}
