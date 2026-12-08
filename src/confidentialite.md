@@ -2,6 +2,7 @@
 layout: layouts/_base
 title: Politique de confidentialité
 permalink: /confidentialite/
+description: 'Comment Auto Bolle SA traite vos données : contact, newsletter, prise de rendez-vous, prestataires, durées de conservation et vos droits.'
 ---
 
 <main>
@@ -10,8 +11,7 @@ permalink: /confidentialite/
 # Politique de confidentialité
 
 <div class="legal-callout">
-<p><strong>En prenant rendez-vous chez Auto Bolle SA, vous recevrez notre newsletter mensuelle (offres, véhicules d'occasion, conseils d'entretien). Vous pouvez la refuser à tout moment, gratuitement : lien de désinscription dans chaque envoi, ou simple e-mail à info@autobolle.ch.</strong></p>
-<p>Sur le site autobolle.ch, vous n'êtes inscrit à la newsletter que si vous vous inscrivez vous-même, sur la page Newsletter ou en cochant la case prévue dans le formulaire de contact, puis confirmez l'e-mail reçu.</p>
+<p><strong>Vous n'êtes inscrit à la newsletter mensuelle d'Auto Bolle SA que si vous vous inscrivez vous-même, sur la page Newsletter ou en cochant la case prévue dans le formulaire de contact, puis confirmez l'e-mail reçu. Vous pouvez vous désinscrire à tout moment, gratuitement : lien de désinscription dans chaque envoi, ou simple e-mail à info@autobolle.ch.</strong></p>
 </div>
 
 ## Responsable du traitement
@@ -29,9 +29,7 @@ Auto Bolle SA, Route de Genève 14, 1131 Tolochenaz – 021 802 22 22 – info@a
 
 - Organiser et effectuer le rendez-vous et les travaux demandés.
 - Répondre aux demandes reçues par e-mail ou WhatsApp.
-- Envoyer la newsletter sur les offres et services d'Auto Bolle :
-  - aux clients ayant pris rendez-vous, avec possibilité de refuser à tout moment ;
-  - aux personnes inscrites via le site (page Newsletter ou case du formulaire de contact), après confirmation de leur adresse.
+- Envoyer la newsletter sur l'actualité et les services d'Auto Bolle aux personnes inscrites via le site (page Newsletter ou case du formulaire de contact), après confirmation de leur adresse.
 
 Les données ne sont ni vendues ni utilisées pour la publicité de tiers.
 
@@ -60,7 +58,7 @@ Vous pouvez demander à tout moment l'accès à vos données, leur rectification
 
 ## Mise à jour
 
-Dernière mise à jour : novembre 2026. Version en vigueur : autobolle.ch/confidentialite
+Dernière mise à jour : décembre 2026. Version en vigueur : autobolle.ch/confidentialite
 
 </div>
 </main>
