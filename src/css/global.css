@@ -236,6 +236,7 @@ h3 {
   color: var(--brand);
   font-size: 0.85rem;
   font-weight: 500;
+  padding-bottom: 0.2rem;
 }
 .pitch-label-hero {
   font-size: 0.85rem;
@@ -396,17 +397,15 @@ section {
   background: var(--bg-1);
 }
 
+.logo-partners {
+  padding-top: 1rem;
+}
+
 img {
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
-/* @media (min-width: 64em) {
-  .hero-img picture {
-    max-width: 90%;
-    margin-inline: auto;
-  }
-} */
 
 @media (max-width: 40em) {
   .hero-video {

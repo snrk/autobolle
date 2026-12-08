@@ -13,8 +13,8 @@ title: Garage Carroserie Autobolle
       "hero-img-home" %}
       <div class="hero-content">
         <h1>
-          Expert automobile<br />à&nbsp;votre service
-          <br class="br-mobile" />depuis&nbsp;1994
+          Sortie Morges-Ouest,&nbsp;<br />
+          <br class="br-mobile" />à votre service depuis&nbsp;1994
         </h1>
 
         <a href="{{ base }}/vehicules-occasion/" class="btn"
@@ -33,6 +33,12 @@ title: Garage Carroserie Autobolle
           familiale et multimarque, nous réunissons sous un même toit
           tous les métiers de la voiture.
         </p>
+        <div class="logo-partners">
+          {% themedImage "./src/assets/images/home-1-light.png",
+          "./src/assets/images/home-1-dark.png", "Newsletter mensuelle
+          Auto Bolle", "(max-width: 54em) 90vw, 600px", "lazy",
+          "newsletter-img" %}
+        </div>
       </div>
 
       {% set services = [ { label: "Achat et Vente", url:
@@ -76,7 +82,7 @@ title: Garage Carroserie Autobolle
         <a href="{{ base }}/newsletter/" class="btn">Newsletter</a>
       </div>
 
-      <div class="newsletter-illu hero-img">
+      <div class="newsletter-illu">
         {% themedImage "./src/assets/images/newsletter-light.png",
         "./src/assets/images/newsletter-dark.png", "Newsletter
         mensuelle Auto Bolle", "(max-width: 54em) 90vw, 600px",

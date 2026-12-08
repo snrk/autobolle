@@ -105,7 +105,7 @@ export default [
   {
     prenom: 'Luna',
     nom: 'Sechaud',
-    secteur: 'Apprentis',
+    secteur: 'Apprentie',
     fonction: 'Administration',
     image: img('luna-sechaud'),
   },

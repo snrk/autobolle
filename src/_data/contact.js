@@ -32,9 +32,12 @@ export default {
       plages: [
         {
           jours: 'Lu – Ve',
-          heures: ['07h30 – 12h30', '13h30 – 18h30'],
+          heures: ['06h00 – 20h30'],
         },
-        { jours: 'Samedi', heures: ['09h00 – 13h00'] },
+        {
+          jours: 'Sa – Di',
+          heures: ['06h30 – 20h30'],
+        },
       ],
     },
   ],

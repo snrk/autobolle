@@ -14,11 +14,18 @@ export default {
             "Véhicules neufs et d'occasion soigneusement sélectionnés. Reprise, financement et dépôt-vente.",
         },
         {
-          title: "Véhicules d'occasion",
+          title: 'Nos véhicules',
           url: '/vehicules-occasion/',
           icon: icons['vehiculesOccasion'].icon,
           description:
             'Une sélection contrôlée, garantie minimum 12 mois. Des prix transparents, sans mauvaises surprises.',
+        },
+        {
+          title: 'Entretien',
+          url: '/entretien/',
+          icon: icons['entretien'].icon,
+          description:
+            'Vidanges, contrôles et maintenance selon les normes constructeur. Préservez la valeur de votre véhicule.',
         },
         {
           title: 'Atelier',
@@ -40,13 +47,6 @@ export default {
           icon: icons['location'].icon,
           description:
             'Des véhicules disponibles rapidement pour tous vos besoins. Courte ou longue durée.',
-        },
-        {
-          title: 'Entretien',
-          url: '/entretien/',
-          icon: icons['entretien'].icon,
-          description:
-            'Vidanges, contrôles et maintenance selon les normes constructeur. Préservez la valeur de votre véhicule.',
         },
         {
           title: 'Racing',
