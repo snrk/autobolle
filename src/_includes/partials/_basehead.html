@@ -20,6 +20,9 @@
 {% if page.url == "/404.html" %}<meta
   name="robots"
   content="noindex"
+/>{% endif %} {% if env != "production" %}<meta
+  name="robots"
+  content="noindex"
 />{% endif %}
 <link rel="canonical" href="{{ site.url }}{{ page.url }}" />
 <!-- Light mode favicon -->
@@ -51,7 +54,6 @@
 <link rel="stylesheet" href="/css/pages.css" />
 <script type="module" src="/js/cars.js" defer></script>
 <script type="module" src="/js/main.js" defer></script>
-
 <script>
   window.API_URL = '{{ site.apiUrl }}'
 </script>

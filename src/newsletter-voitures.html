@@ -1,0 +1,147 @@
+---
+permalink: /newsletter-voitures/
+eleventyExcludeFromCollections: true
+---
+
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1"
+    />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Newsletter · sélection de voitures</title>
+    <style>
+      body {
+        margin: 0;
+        font:
+          14px/1.4 system-ui,
+          sans-serif;
+        background: #f3f3f3;
+        color: #151515;
+      }
+      .nl {
+        display: grid;
+        grid-template-columns: 360px 1fr;
+        gap: 24px;
+        padding: 24px;
+      }
+      .nl h1 {
+        font-size: 20px;
+        margin: 0 0 16px;
+      }
+      .nl label {
+        display: block;
+        margin-bottom: 10px;
+      }
+      .nl input[type='text'] {
+        width: 100%;
+        padding: 6px 8px;
+        box-sizing: border-box;
+      }
+      .nl-list {
+        list-style: none;
+        margin: 16px 0 0;
+        padding: 0;
+        max-height: 60vh;
+        overflow: auto;
+      }
+      .nl-list li {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        padding: 6px;
+        border-radius: 8px;
+        cursor: pointer;
+      }
+      .nl-list li:hover {
+        background: #fff;
+      }
+      .nl-list li.is-on {
+        background: #acd8cc;
+      }
+      .nl-list img {
+        width: 64px;
+        height: 48px;
+        object-fit: cover;
+        border-radius: 4px;
+      }
+      .nl-list .nl-n {
+        margin-left: auto;
+        font-weight: bold;
+        min-width: 1.5em;
+        text-align: right;
+      }
+      .nl-actions {
+        display: flex;
+        gap: 8px;
+        margin: 16px 0;
+      }
+      .nl-actions button {
+        padding: 8px 14px;
+        border: 0;
+        border-radius: 8px;
+        background: #151515;
+        color: #fff;
+        cursor: pointer;
+      }
+      .nl-actions button.ghost {
+        background: #ddd;
+        color: #151515;
+      }
+      .nl iframe {
+        width: 100%;
+        height: 75vh;
+        border: 0;
+        background: #fff;
+      }
+      .nl textarea {
+        width: 100%;
+        height: 160px;
+        font: 12px monospace;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="nl">
+      <div>
+        <h1>Voitures pour la newsletter</h1>
+        <label
+          >Titre de la section (vide = aucun)
+          <input
+            type="text"
+            id="nl-title"
+            value="Nos dernières occasions"
+          />
+        </label>
+        <label
+          >Campagne UTM (ex. 2027-01, vide = aucun suivi)
+          <input type="text" id="nl-utm" value="" />
+        </label>
+        <label
+          ><input type="checkbox" id="nl-all" checked /> Bouton « Voir
+          tous nos véhicules »</label
+        >
+        <p id="nl-status">Chargement…</p>
+        <ul class="nl-list" id="nl-list"></ul>
+      </div>
+      <div>
+        <div class="nl-actions">
+          <button type="button" id="nl-copy">Copier le HTML</button>
+          <button type="button" class="ghost" id="nl-reset">
+            Vider la sélection
+          </button>
+        </div>
+        <iframe id="nl-preview" title="Aperçu e-mail"></iframe>
+        <textarea id="nl-code" readonly></textarea>
+      </div>
+    </div>
+
+    <script>
+      window.API_URL = '{{ site.apiUrl }}'
+    </script>
+    <script type="module" src="/js/newsletter-builder.js"></script>
+  </body>
+</html>
