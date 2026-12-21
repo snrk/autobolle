@@ -11,6 +11,17 @@ description: 'Garage familial multimarque à Tolochenaz depuis 1994 : vente, occ
       {% image "./src/assets/images/hero-home.jpg", "Garage Autobolle
       à Tolochenaz", "(max-width: 90em) 100vw, 1440px", "eager",
       "hero-img-home" %}
+      <script>
+        ;(() => {
+          const h = document.currentScript.parentElement
+          const img = h.querySelector('img')
+          h.dataset.loading = ''
+          img
+            .decode()
+            .catch(() => {})
+            .then(() => delete h.dataset.loading)
+        })()
+      </script>
       <div class="hero-content">
         <h1>
           Sortie Morges-Ouest,&nbsp;<br />
