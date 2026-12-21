@@ -35,6 +35,11 @@ function getAs24Token() {
     ]));
     $json = json_decode($res);
 
+        $json = json_decode($res);
+    if (empty($json->access_token)) return null;
+
+    @file_put_contents($cacheFile, json_encode([
+
     @file_put_contents($cacheFile, json_encode([
         'token'   => $json->access_token,
         'expires' => time() + ($json->expires_in ?? 86400),
